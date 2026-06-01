@@ -1,0 +1,31 @@
+{
+  "name": "openai-compatible-api-health-checker",
+  "version": "0.1.0",
+  "description": "A tiny CLI that checks OpenAI-compatible and public APIs before you build on them.",
+  "type": "commonjs",
+  "bin": {
+    "api-health-checker": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js examples/apis.json --out report.md",
+    "test": "node test/run-tests.js"
+  },
+  "keywords": [
+    "openai-compatible",
+    "api",
+    "public-api",
+    "api-monitoring",
+    "developer-tools",
+    "integration-testing"
+  ],
+  "homepage": "https://www.tken.shop/register?next=%2Fconsole%2Ftoken&utm_source=github&utm_medium=package_json&utm_campaign=openai_compatible_api_health_checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vivian254338489/openai-compatible-api-health-checker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vivian254338489/openai-compatible-api-health-checker/issues"
+  },
+  "author": "",
+  "license": "MIT"
+}

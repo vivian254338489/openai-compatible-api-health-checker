@@ -1,0 +1,14 @@
+[
+  {
+    "name": "GitHub API",
+    "url": "https://api.github.com",
+    "expectedStatus": 200,
+    "tags": ["developer-tools", "json"]
+  },
+  {
+    "name": "HTTPBin JSON",
+    "url": "https://httpbin.org/json",
+    "expectedStatus": 200,
+    "tags": ["testing", "json"]
+  }
+]
